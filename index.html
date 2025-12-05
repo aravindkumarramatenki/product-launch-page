@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AuraSound Pro — Premium Headphones</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <meta name="theme-color" content="#0b1220" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">AuraSound<span class="logo-dot">Pro</span></a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#specs">Specs</a></li>
+          <li><a href="#purchase">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-card glass">
+        <div class="hero-left">
+          <span class="eyebrow">Introducing the new standard</span>
+          <h1 class="hero-title">AuraSound Pro — Immersive Audio Experience</h1>
+          <p class="lead">
+            Feel music the way artists intended. Crystal-clear highs, deep
+            resonant bass, and industry-leading ANC, wrapped in an ergonomic,
+            premium design.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#purchase" class="btn btn-primary">Pre-Order — $299</a>
+            <a href="#features" class="btn btn-outline">Explore Features</a>
+          </div>
+
+          <ul class="hero-kv">
+            <li>40mm Hi-Res Drivers</li>
+            <li>Bluetooth 5.2 Multipoint</li>
+            <li>30-Hour Battery • USB-C Fast Charge</li>
+          </ul>
+        </div>
+
+        <figure class="hero-visual" aria-hidden="true">
+          <img src="hero-headphones.jpeg" alt="AuraSound Pro Premium Headphones" />
+          <figcaption class="visually-hidden">AuraSound Pro</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="container features">
+      <h2 class="section-title">Why Choose AuraSound Pro?</h2>
+
+      <div class="feature-grid">
+        <article class="feature-card neu">
+          <div class="icon">🎧</div>
+          <h3>Active Noise Cancellation</h3>
+          <p>Industry-leading ANC that adapts to your environment for pure listening.</p>
+        </article>
+
+        <article class="feature-card neu">
+          <div class="icon">🔋</div>
+          <h3>30-Hour Battery</h3>
+          <p>Days of listening, quick USB-C top-ups and a fast-charge boost in 10 minutes.</p>
+        </article>
+
+        <article class="feature-card neu">
+          <div class="icon">🔊</div>
+          <h3>Hi-Res Drivers</h3>
+          <p>Custom 40mm driver tuning for a refined, detailed soundstage.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs" class="specs dark-glass">
+      <div class="container specs-inner">
+        <div class="specs-media">
+          <img src="hero-headphones2.jpeg" alt="Close-up view of earcup materials and stitching" />
+        </div>
+
+        <div class="specs-copy">
+          <h2 class="section-title inverse">Technical Specifications</h2>
+          <ul class="spec-list">
+            <li><strong>Driver Size:</strong> 40mm Custom Dynamic</li>
+            <li><strong>Bluetooth:</strong> 5.2 (Multipoint)</li>
+            <li><strong>ANC Modes:</strong> Transparency & Isolation</li>
+            <li><strong>Charging:</strong> USB-C Fast Charge (10 min → 4 hours)</li>
+            <li><strong>Materials:</strong> Anodized Aluminum & Memory Foam</li>
+            <li><strong>Weight:</strong> 260g</li>
+          </ul>
+
+          <a class="btn btn-ghost" href="#" download>Download Full Manual</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="purchase" class="purchase container-bleed">
+      <div class="purchase-inner">
+        <div class="purchase-copy">
+          <h2>Ready to transform your listening?</h2>
+          <p class="muted">Limited-time pre-order: receive priority shipping and exclusive packaging.</p>
+        </div>
+
+        <form class="purchase-form" onsubmit="event.preventDefault(); this.querySelector('.btn-primary').classList.add('btn-success');">
+          <label for="email" class="visually-hidden">Email</label>
+          <input id="email" type="email" placeholder="Enter your email for exclusive updates" required />
+          <button type="submit" class="btn btn-primary">Secure My AuraSound Pro</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-cta" href="#purchase" aria-label="Pre-order AuraSound Pro">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 AuraSound Inc. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
